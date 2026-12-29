@@ -1,6 +1,6 @@
 
 ## Repositorio GitHub
-**URL:** [URL_DEL_REPOSITORIO]
+**URL:** (https://github.com/davidbg5098/LLM_Entrega_Asistente-turistico.git)
 
 # Asistente turístico de Tenerife<br>
 ## 1. Descripción del proyecto
